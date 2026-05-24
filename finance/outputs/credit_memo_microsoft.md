@@ -1,0 +1,143 @@
+# CREDIT MEMO
+
+---
+
+| | |
+|---|---|
+| **Credit Memo #** | CM-2024-0418 |
+| **Date** | April 18, 2024 |
+| **Page** | 1 of 1 |
+
+---
+
+## Issued By
+
+**Acme Corp**
+123 Technology Drive, Suite 400
+San Francisco, CA 94105
+EIN: 47-1234567
+AP/AR Contact: Dana Chen, Controller
+Email: dana.chen@acmecorp.com | Phone: (415) 555-0192
+
+---
+
+## Issued To
+
+**Microsoft Corporation**
+Attn: Accounts Payable
+One Microsoft Way
+Redmond, WA 98052-6399
+Vendor ID: MSFT-00042
+
+---
+
+## Reference Information
+
+| Field | Detail |
+|---|---|
+| **Original Invoice #** | INV-2024-0312 |
+| **Original Invoice Date** | March 12, 2024 |
+| **Original Invoice Amount** | $48,750.00 USD |
+| **Contract / Order #** | SOW-MSFT-2024-001 |
+| **Reason Code** | Partial Service Cancellation — Pro-Rata Credit |
+
+---
+
+## Reason for Credit
+
+Microsoft Corporation submitted a written cancellation notice on March 28, 2024, for **15 of the 30 seats** covered under the annual SaaS subscription agreement (SOW-MSFT-2024-001). Per Section 8.2 of the Master Subscription Agreement, customers cancelling seats mid-term are entitled to a pro-rata credit for the unused portion of the prepaid subscription period.
+
+Cancellation effective date: **April 1, 2024**
+Remaining subscription term at cancellation: **9 months** (April 1 – December 31, 2024)
+
+---
+
+## Credit Calculation
+
+| Line | Description | Unit Price | Qty | Proration Factor | Amount |
+|------|-------------|------------|-----|-----------------|--------|
+| 1 | SaaS Annual Subscription — Pro-Rata Credit | $3,250.00 / seat / yr | 15 seats | 9/12 (0.75) | **$(36,562.50)** |
+
+> **Calculation detail:** 15 seats × $3,250.00 × (9 ÷ 12) = **$36,562.50**
+
+---
+
+## Financial Summary
+
+| | Amount (USD) |
+|---|---|
+| Original Invoice Amount | $48,750.00 |
+| Credit Amount (this memo) | $(36,562.50) |
+| **Net Balance Remaining** | **$12,187.50** |
+
+---
+
+## Tax Treatment
+
+The original subscription services were invoiced without sales tax pursuant to Microsoft's tax-exempt status on record (Exemption Certificate #WA-2023-EX-44921). Accordingly, **no sales tax adjustment** is applicable to this credit memo.
+
+*If your tax-exempt certificate has lapsed or changed, please contact our AR team immediately.*
+
+---
+
+## GL Coding (Internal Use — Acme Corp)
+
+| Account | Description | Debit | Credit |
+|---------|-------------|-------|--------|
+| 4010 — SaaS Subscription Revenue | Revenue reversal — pro-rata cancellation | $36,562.50 | |
+| 1200 — Accounts Receivable — MSFT | Reduction of open AR balance | | $36,562.50 |
+
+*JE Reference:* JE-2024-0418-CM | *Approved by:* Dana Chen, Controller | *Date:* April 18, 2024
+
+---
+
+## Application of Credit
+
+**Option A — Applied Against Open AR (Recommended)**
+This credit will be applied against Invoice INV-2024-0312 ($48,750.00), reducing the net amount due to **$12,187.50 USD**, payable by the original net-30 terms (due **April 11, 2024**).
+
+> Since the original due date has passed, please remit $12,187.50 at your earliest convenience referencing Invoice INV-2024-0312 and Credit Memo CM-2024-0418.
+
+**Option B — Cash Refund**
+If no open invoices are outstanding, Acme Corp will issue a refund via ACH within **10 business days** of written confirmation. Please provide updated banking instructions to ar@acmecorp.com if ACH details have changed since our last payment.
+
+---
+
+## Authorizations
+
+| Role | Name | Signature | Date |
+|------|------|-----------|------|
+| Prepared by | Dana Chen, Controller | _Dana Chen_ | April 18, 2024 |
+| Approved by | Alex Rivera, CFO | _Alex Rivera_ | April 18, 2024 |
+
+---
+
+## Notes & Disclosures
+
+1. **Prior Period Impact**: This credit memo relates to revenue recognized in Q1 2024 (March). The pro-rata reversal of $36,562.50 is recorded in April 2024 (the month of cancellation) and does not constitute a prior-period adjustment under ASC 606. The remaining 15 active seats continue under the original contract through December 31, 2024.
+
+2. **Revenue Recognition (ASC 606)**: The remaining $12,187.50 portion of INV-2024-0312 represents subscription revenue that has been fully earned through March 31, 2024, and is not subject to further proration.
+
+3. **Deferred Revenue**: Acme Corp's deferred revenue balance for SOW-MSFT-2024-001 will be reduced by $36,562.50, reflecting the reversal of the remaining prepaid subscription liability for the cancelled seats. Updated deferred revenue roll-forward schedule attached.
+
+4. **Audit Trail**: Supporting documentation (signed cancellation notice, original contract, seat utilization report) is archived in document management system under folder `/MSFT/2024/CM-2024-0418/`.
+
+---
+
+## Questions?
+
+Please contact our Accounts Receivable team:
+
+**Dana Chen, Controller — Acme Corp**
+Email: dana.chen@acmecorp.com
+Direct: (415) 555-0192
+Office hours: Monday–Friday, 8:00 AM – 5:00 PM PT
+
+---
+
+*This credit memo supersedes any prior communications regarding the partial cancellation of SOW-MSFT-2024-001. Please retain for your records.*
+
+---
+
+*Generated by the Bookkeeper & Controller Agent (Dana) — Acme Corp Finance Team*
+*Document Reference: CM-2024-0418 | Rev 1.0*
