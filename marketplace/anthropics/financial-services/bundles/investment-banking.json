@@ -1,0 +1,47 @@
+{
+  "name": "Investment Banking Bundle",
+  "id": "investment-banking",
+  "version": "1.0.0",
+  "description": "Complete vertical skill bundle for investment banking workflows. Covers the full IB lifecycle: origination, pitch creation, market research, financial analysis, and investment due diligence.",
+  "use_cases": [
+    "Originating and pitching M&A sell-side and buy-side mandates",
+    "Preparing CIMs, management presentations, and fairness opinions",
+    "Running competitive processes and buyer universe analysis",
+    "Executing ECM and DCM capital markets transactions",
+    "Conducting financial due diligence and valuation analysis",
+    "Building sector coverage materials and thematic pitches"
+  ],
+  "includes": [
+    {
+      "plugin": "pitch-agent",
+      "role": "Primary: creates all pitch materials, CIMs, roadshow decks, and capital markets presentations"
+    },
+    {
+      "plugin": "market-researcher",
+      "role": "Supports: industry context, competitive landscape, and market sizing for pitchbooks and CIMs"
+    },
+    {
+      "plugin": "financial-analysis",
+      "role": "Core: financial modeling, valuation (DCF, comps, LBO, precedents), and financial due diligence"
+    },
+    {
+      "plugin": "gl-reconciler",
+      "role": "Supporting: financial statement normalization and quality-of-earnings reconciliation in due diligence"
+    }
+  ],
+  "agents": [
+    "finance/finance-pitch-agent.md",
+    "finance/finance-market-researcher.md",
+    "finance/finance-financial-analyst.md",
+    "finance/finance-fpa-analyst.md",
+    "finance/finance-investment-researcher.md",
+    "finance/finance-gl-reconciler.md"
+  ],
+  "workflow": {
+    "origination": ["market-researcher", "financial-analysis"],
+    "pitching": ["pitch-agent", "market-researcher"],
+    "due_diligence": ["financial-analysis", "gl-reconciler", "market-researcher"],
+    "execution": ["pitch-agent", "financial-analysis"]
+  },
+  "tags": ["investment-banking", "M&A", "ECM", "DCM", "pitchbook", "CIM", "valuation", "due-diligence"]
+}

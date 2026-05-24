@@ -1,0 +1,61 @@
+{
+  "marketplace": "anthropics/financial-services",
+  "version": "1.0.0",
+  "description": "Production-ready AI agents for financial services — investment banking, equity research, FP&A, accounting, and market intelligence.",
+  "homepage": "https://github.com/anthropics/agency-agents/tree/main/finance",
+  "license": "MIT",
+  "plugins": {
+    "financial-analysis": {
+      "name": "Financial Analysis",
+      "description": "Core financial analysis skills and connectors. Install first — provides the foundational capabilities required by named agents and vertical bundles.",
+      "type": "core",
+      "agents": [
+        "finance/finance-financial-analyst.md",
+        "finance/finance-fpa-analyst.md"
+      ],
+      "tags": ["core", "financial-modeling", "valuation", "forecasting"]
+    },
+    "pitch-agent": {
+      "name": "Pitch Architect",
+      "description": "Elite investment banking pitch specialist. Crafts pitchbooks, CIMs, management presentations, IPO roadshow decks, and capital markets materials that win mandates and close transactions.",
+      "type": "agent",
+      "agents": [
+        "finance/finance-pitch-agent.md"
+      ],
+      "requires": ["financial-analysis"],
+      "tags": ["investment-banking", "pitchbook", "M&A", "capital-markets", "CIM", "IPO"]
+    },
+    "gl-reconciler": {
+      "name": "GL Reconciler",
+      "description": "Precision general ledger reconciliation specialist. Automates account matching, clears suspense and intercompany accounts, and closes books faster without leaving reconciling items for the auditors.",
+      "type": "agent",
+      "agents": [
+        "finance/finance-gl-reconciler.md"
+      ],
+      "tags": ["accounting", "reconciliation", "close", "SOX", "audit", "intercompany"]
+    },
+    "market-researcher": {
+      "name": "Market Researcher",
+      "description": "Strategic market intelligence specialist. Sizes markets with bottom-up rigor, maps competitive landscapes, and delivers decision-grade industry intelligence for investment and M&A contexts.",
+      "type": "agent",
+      "agents": [
+        "finance/finance-market-researcher.md"
+      ],
+      "tags": ["market-sizing", "competitive-intelligence", "TAM", "industry-analysis", "due-diligence"]
+    },
+    "investment-banking": {
+      "name": "Investment Banking Bundle",
+      "description": "Complete vertical bundle for IB workflows. Includes pitch creation, market research, financial analysis, and investment research — everything needed to originate, pitch, and execute M&A and capital markets transactions.",
+      "type": "bundle",
+      "bundle": "bundles/investment-banking.json",
+      "tags": ["bundle", "investment-banking", "M&A", "capital-markets"]
+    },
+    "equity-research": {
+      "name": "Equity Research Bundle",
+      "description": "Complete vertical bundle for equity research workflows. Includes market research, investment research, financial analysis, and FP&A — built for the full research lifecycle from idea generation to published report.",
+      "type": "bundle",
+      "bundle": "bundles/equity-research.json",
+      "tags": ["bundle", "equity-research", "buy-side", "fundamental-analysis", "due-diligence"]
+    }
+  }
+}

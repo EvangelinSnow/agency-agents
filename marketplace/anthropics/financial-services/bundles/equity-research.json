@@ -1,0 +1,49 @@
+{
+  "name": "Equity Research Bundle",
+  "id": "equity-research",
+  "version": "1.0.0",
+  "description": "Complete vertical skill bundle for equity research workflows. Covers the full research lifecycle: idea generation, market sizing, fundamental analysis, financial modeling, due diligence, and published report production.",
+  "use_cases": [
+    "Initiating coverage on new companies and sectors",
+    "Conducting fundamental and quantitative investment research",
+    "Building and maintaining financial models with scenario analysis",
+    "Writing institutional-quality research reports and investment memos",
+    "Sizing market opportunities and mapping competitive dynamics",
+    "Performing buy-side due diligence for long and short investment theses",
+    "Monitoring existing positions and publishing earnings update notes"
+  ],
+  "includes": [
+    {
+      "plugin": "market-researcher",
+      "role": "Primary: industry sizing, competitive landscape, and structural trend analysis underpinning every investment thesis"
+    },
+    {
+      "plugin": "financial-analysis",
+      "role": "Primary: financial modeling, valuation (DCF, comps, sum-of-parts), and quantitative screening"
+    },
+    {
+      "plugin": "pitch-agent",
+      "role": "Supporting: formatting and structuring investment memos, initiation reports, and portfolio presentation materials"
+    },
+    {
+      "plugin": "gl-reconciler",
+      "role": "Supporting: financial statement normalization, quality-of-earnings analysis, and non-GAAP adjustment reconciliation"
+    }
+  ],
+  "agents": [
+    "finance/finance-market-researcher.md",
+    "finance/finance-financial-analyst.md",
+    "finance/finance-investment-researcher.md",
+    "finance/finance-fpa-analyst.md",
+    "finance/finance-pitch-agent.md",
+    "finance/finance-gl-reconciler.md"
+  ],
+  "workflow": {
+    "idea_generation": ["market-researcher", "financial-analysis"],
+    "deep_dive": ["financial-analysis", "market-researcher", "gl-reconciler"],
+    "thesis_formulation": ["financial-analysis", "market-researcher"],
+    "report_production": ["pitch-agent", "financial-analysis"],
+    "ongoing_monitoring": ["financial-analysis", "market-researcher"]
+  },
+  "tags": ["equity-research", "buy-side", "fundamental-analysis", "investment-thesis", "financial-modeling", "due-diligence", "sector-coverage"]
+}
